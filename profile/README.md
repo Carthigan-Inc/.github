@@ -13,7 +13,7 @@ Carthigan is a software engineering and research company building high-efficienc
 | Project | Description | License | Links |
 |---|---|---|---|
 | **Nile-Luganda-Tools** | 6,068-example Luganda (`lg`) & Kampala Luglish tool-calling dataset and evaluation harness covering 22 mobile assistant actions, East African clock conventions, multi-tool chains, and clarification turns. | Apache 2.0 | [GitHub](https://github.com/Carthigan-Inc/nile-luganda-tools) · [Hugging Face](https://huggingface.co/datasets/carthigan-research/Nile-Luganda-Tools) |
-| **Nile-Luganda-Chat** | 6,101-example Luganda (`lg`) & Kampala Luglish conversational, proverbs (*engero*), UGX business math, East African clock, SMS summarization, coding & Kampala dialogue dataset. | Apache 2.0 | [GitHub](https://github.com/Carthigan-Inc/nile-luganda-chat) · [Hugging Face](https://huggingface.co/datasets/carthigan-research/Nile-Luganda-Chat) |
+| **Nile-Luganda-Chat** | 14,862-example Luganda (`lg`) & Kampala Luglish conversational, WAXAL native-fluency, proverbs (*engero*), UGX business math, East African clock, SMS summarization & coding dataset. | CC-BY-SA-4.0 | [GitHub](https://github.com/Carthigan-Inc/nile-luganda-chat) · [Hugging Face](https://huggingface.co/datasets/carthigan-research/Nile-Luganda-Chat) |
 
 ---
 
